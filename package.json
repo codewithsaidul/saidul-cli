@@ -1,7 +1,7 @@
 {
-  "name": "saidul-cli",
+  "name": "codewithsaidul-cli",
   "version": "1.0.0",
-  "title": "Saidul CLI – Express Module Generator by CodeWithSaidul",
+  "title": "codewithsaidul CLI – Express Module Generator by CodeWithSaidul",
   "description": "A fast and powerful CLI tool by CodeWithSaidul to generate Express.js modules, controllers, and services in a clean, object-oriented structure. Perfect for Node.js backend developers who want to speed up workflow.",
   "bin": {
     "cws": "./bin/index.js"
@@ -26,14 +26,18 @@
     "cli",
     "developer tool"
   ],
-  "homepage": "https://github.com/codewithsaidul/saidul-cli#readme",
+  "homepage": "https://github.com/codewithsaidul/codewithsaidul-cli#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/codewithsaidul/saidul-cli.git"
+    "url": "git+https://github.com/codewithsaidul/codewithsaidul-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/codewithsaidul/saidul-cli/issues"
+    "url": "https://github.com/codewithsaidul/codewithsaidul-cli/issues"
   },
-  "author": "Saidul Islam Rana <codewithsaidul@gmail.com> (https://github.com/codewithsaidul)",
+  "author": {
+    "name": "Saidul Islam Rana",
+    "email": "codewithsaidul@gmail.com",
+    "url": "https://github.com/codewithsaidul"
+  },
   "license": "MIT"
 }

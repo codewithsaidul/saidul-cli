@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+
 import fs from "fs";
 import path from "path";
 import inquirer from "inquirer";
@@ -6,14 +7,14 @@ import inquirer from "inquirer";
 const args = process.argv.slice(2);
 
 if (args.length < 2) {
-  console.log("Usage: cws cli <feature_name>");
+  console.log("Usage: cws create <feature_name>");
   process.exit(1);
 }
 
 const [cmd, featureName] = args;
 
-if (cmd !== "cli") {
-  console.log("Invalid command. Use: cws cli <feature_name>");
+if (cmd !== "create") {
+  console.log("Invalid command. Use: cws create <feature_name>");
   process.exit(1);
 }
 

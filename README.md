@@ -8,7 +8,7 @@ Interactive, fast, and perfect for structuring your backend projects.
 ### Install globally via npm:
 
 ```
-npm install -g saidul-cli
+npm install -g codewithsaidul-cli
 ```
 
 ## Usage
@@ -16,7 +16,7 @@ npm install -g saidul-cli
 ### Generate a module:
 
 ```
-cws cli <feature_name>
+cws create <feature_name>
 ```
 
 Replace <feature_name> with the name of your feature/module (e.g., appointment).
@@ -34,7 +34,7 @@ You will also be asked whether to generate inside src/app/modules or just src/mo
 ##### Example:
 
 ```
-cws cli appointment
+cws create appointment
 ```
 
 ## 🗂 Generated Files
@@ -77,14 +77,14 @@ src/app/modules/appointment/
 #### Install the package
 
 ```
-npm i -g saidul-cli
+npm i -g codewithsaidul-cli
 
 ```
 
 ###### 1. Run
 
 ```
-cws cli appointment
+cws create appointment
 ```
 
 ###### 2. Select database system (use arrow keys):
