@@ -1,0 +1,39 @@
+{
+  "name": "saidul-cli",
+  "version": "1.0.0",
+  "title": "Saidul CLI – Express Module Generator by CodeWithSaidul",
+  "description": "A fast and powerful CLI tool by CodeWithSaidul to generate Express.js modules, controllers, and services in a clean, object-oriented structure. Perfect for Node.js backend developers who want to speed up workflow.",
+  "bin": {
+    "cws": "./bin/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/index.js"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.7"
+  },
+  "keywords": [
+    "saidul-cli",
+    "cws",
+    "codewithsaidul",
+    "express-generator",
+    "express cli tool",
+    "node cli generator",
+    "backend development",
+    "express module generator",
+    "nodejs",
+    "cli",
+    "developer tool"
+  ],
+  "homepage": "https://github.com/codewithsaidul/saidul-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codewithsaidul/saidul-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codewithsaidul/saidul-cli/issues"
+  },
+  "author": "Saidul Islam Rana <codewithsaidul@gmail.com> (https://github.com/codewithsaidul)",
+  "license": "MIT"
+}
